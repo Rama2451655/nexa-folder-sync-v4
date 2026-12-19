@@ -92,7 +92,6 @@ object SourceSyncConfig {
 
     fun getPreviousUploadedFolder(c: Context): String =
         prefs(c).getString("previous_uploaded_folder", "").orEmpty()
-}
 
     private fun sha256(input: String): String {
         val md = MessageDigest.getInstance("SHA-256")
@@ -163,3 +162,4 @@ object SourceSyncConfig {
 
     fun isMainPathLockedForUser(c: Context): Boolean =
         isProjectLocked(c) && getDestPath(c).isNotEmpty()
+}
