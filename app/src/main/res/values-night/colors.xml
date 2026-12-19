@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#818CF8</color>
+    <color name="brand_container">#312E81</color>
+    <color name="on_brand_container">#E0E7FF</color>
+
+    <color name="page_bg">#0B1120</color>
+    <color name="card_bg">#111827</color>
+    <color name="card_stroke">#1F2937</color>
+    <color name="field_bg">#1E293B</color>
+    <color name="sel_bg">#1E1B4B</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+
+    <color name="success">#22C55E</color>
+    <color name="warning">#F59E0B</color>
+    <color name="danger">#EF4444</color>
+    <color name="badge_bg">#422006</color>
+
+    <color name="folder_gold">#FBBF24</color>
+    <color name="ic_launcher_bg">#1E1B4B</color>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing outer ring accent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.35"
+        android:pathData="M54,20 A34,34 0 1,1 53.9,20 Z" />
+    <!-- Back folder tab -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M30,36 h15 l5,6 h24 a5,5 0 0 1 5,5 v6 H25 v-12 a5,5 0 0 1 5,-5 z" />
+    <!-- Front crisp folder body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,45 h52 a5,5 0 0 1 5,5 v22 a6,6 0 0 1 -6,6 H29 a6,6 0 0 1 -6,-6 V50 a5,5 0 0 1 5,-5 z" />
+    <!-- Dual-color sync / upload chevron inside folder -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M54,51 L43,62 H50 V71 H58 V62 H65 Z" />
+    <!-- Subtle cyan accent dot (cloud sync indicator) -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M71,53 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>
